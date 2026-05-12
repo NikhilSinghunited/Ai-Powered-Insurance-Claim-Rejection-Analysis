@@ -1,0 +1,31 @@
+ec_PayerName,Denial_Reason_Name,Total_Claims,Total_Denied_Amount
+Humana,Procedure code inconsistent with modifier / missing modifier,4,36488.11
+Aetna,Service not medically necessary,3,33526.97
+Blue Cross Blue Shield,Procedure code inconsistent with modifier / missing modifier,3,25391.92
+United Healthcare,Procedure code inconsistent with modifier / missing modifier,2,24486.4
+Humana,Included in payment for another service,2,19641.64
+Blue Cross Blue Shield,Timely filing limit expired,2,19453.32
+Cigna,Missing attachment or documentation,2,16810.54
+Blue Cross Blue Shield,Included in payment for another service,1,14889.39
+Aetna,Claim lacks required information,2,13801.470000000001
+Humana,Claim lacks required information,1,13498.47
+Humana,Missing attachment or documentation,2,12872.88
+Aetna,Included in payment for another service,1,12861.97
+Blue Cross Blue Shield,Missing attachment or documentation,1,12844.48
+Humana,Service not medically necessary,2,12379.57
+United Healthcare,Claim lacks required information,1,11848.41
+United Healthcare,Missing attachment or documentation,1,11825.48
+Humana,Duplicate claim/service,1,10666.1
+United Healthcare,Included in payment for another service,2,9895.23
+Blue Cross Blue Shield,Missing precertification / prior authorization,2,9326.2
+Aetna,Missing precertification / prior authorization,1,8652.38
+Aetna,Timely filing limit expired,1,7353.46
+Cigna,Service not medically necessary,1,7002.21
+United Healthcare,Duplicate claim/service,1,6701.21
+Cigna,Duplicate claim/service,1,4669.41
+Cigna,Missing precertification / prior authorization,1,4668.4
+Cigna,Claim lacks required information,1,3930.45
+United Healthcare,Missing precertification / prior authorization,1,3106.8
+Aetna,Procedure code inconsistent with modifier / missing modifier,2,2822.9700000000003
+United Healthcare,Timely filing limit expired,1,2539.74
+United Healthcare,Service not medically necessary,1,821.66
