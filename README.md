@@ -218,8 +218,5 @@ This prevents hallucinations while maintaining AI-assisted intelligence.
 ---
 
 # Author
-
-Ashutosh Shukla
-
-B.Tech - IIIT Raichur
+Nikhil Singh
 AI/ML Engineer
